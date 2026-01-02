@@ -1,0 +1,19 @@
+{
+  "llm_url": "http://192.168.0.99:8080/v1/chat/completions",
+  "llm_model": "local-model",
+  "keywords": [
+    "Rust", "FastAPI", "Bun", "Python", "Go", "Zig",
+    "open source", "opensource", "FOSS", "MIT license", "Apache license",
+    "AI", "ML", "machine learning", "deep learning", "neural network",
+    "LLM", "GPT", "Claude", "Llama", "transformer",
+    "YOLO", "Detectron2", "object detection", "computer vision", "CNN",
+    "PyTorch", "TensorFlow", "JAX", "Keras",
+    "Docker", "Kubernetes", "k8s", "container",
+    "Linux", "Unix", "BSD", "NixOS",
+    "privacy", "encryption", "security", "self-hosted",
+    "startup", "YC", "funding", "acquisition"
+  ],
+  "concepts": "I'm interested in: (1) changing tech and societal change - how technology reshapes society, unintended consequences, disruption; (2) humorous accidents of nature and 'truth stranger than fiction' stories - weird science, unusual discoveries, ironic outcomes; (3) open source software and the community around it; (4) AI/ML breakthroughs, especially practical applications like computer vision, object detection, and local/private AI; (5) systems programming, performance optimization, and elegant technical solutions; (6) privacy, security, and self-hosting; (7) startup stories - both successes and failures, lessons learned.",
+  "blacklist": ["bloomberg.com", "wsj.com"],
+  "num_posts": 20
+}
